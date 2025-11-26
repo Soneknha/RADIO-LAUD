@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of RadioLaud - Laudos Inteligentes",
+  "description": "Aplicativo para geração rápida de laudos radiológicos padronizados (TC, RX, RM, US) com assistência de IA.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
